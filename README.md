@@ -48,6 +48,8 @@ The circuit uses a voltage divider — consisting of an LDR and a 10kΩ resistor
   <em>Figure 3: Physical Breadboard Layout</em>
 </p>
 
+- Tinkercad link: https://www.tinkercad.com/things/93H8RwSGfMq-simple-laser-alarm-system?sharecode=WUmpRAopIB4V9z8z6b7LAr5bN_f1WiA23MiEIyTUzGY
+
 
 ## Scope and Limitations
 - Indoor, short-range use only
