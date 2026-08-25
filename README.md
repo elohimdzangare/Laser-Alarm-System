@@ -23,6 +23,9 @@ The circuit uses a voltage divider — consisting of an LDR and a 10kΩ resistor
 | Breadboard | 1 | ELEGOO 400 Pin | Prototyping platform |
 | Power Supply | 4 | AA Batteries | Power source |
 | Jumper Wires | 4 | — | Component connections |
+| Battery Connector | 1 | 2-pin JST/terminal (J1) | On-board connector for external battery leads (PCB version) |
+
+> **Note:** In the breadboard prototype, the battery connects via leads directly to the breadboard's power rails. The PCB version adds an on-board 2-pin connector (J1), so external battery leads connect directly to the board instead.
 
 ## Circuit Diagram
 
@@ -48,8 +51,35 @@ The circuit uses a voltage divider — consisting of an LDR and a 10kΩ resistor
   <em>Figure 3: Physical Breadboard Layout</em>
 </p>
 
+<p align="center">
+  <img width="600" alt="PCB Schematic" src="Updated Schematic.png" />
+  <br/>
+  <em>Figure 4: Updated Schematic (PCB Version)</em>
+</p>
+
+<br/>
+
+<p align="center">
+  <img width="600" alt="PCB Layout" src="PCB Design.png" />
+  <br/>
+  <em>Figure 5: PCB Layout</em>
+</p>
+
+<br/>
+
+<p align="center">
+  <img width="600" alt="PCB 3D Render" src="PCB 3D Render.png" />
+  <br/>
+  <em>Figure 6: PCB 3D Render</em>
+</p>
+
 - Tinkercad link: https://www.tinkercad.com/things/93H8RwSGfMq-simple-laser-alarm-system?sharecode=WUmpRAopIB4V9z8z6b7LAr5bN_f1WiA23MiEIyTUzGY
 
+## PCB Version
+
+This project was later revised from the original breadboard prototype into a custom PCB. The same circuit topology is used; the main change is the addition of J1, a 2-pin connector that lets an external battery be connected via leads instead of mounting it directly on the board.
+
+KiCad project files: [LAS KiCad Files (new)](<LAS%20KiCad%20Files%20(new)>)
 
 ## Scope and Limitations
 - Indoor, short-range use only
